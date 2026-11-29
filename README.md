@@ -1,6 +1,6 @@
 # Escola Inteligente
 
-O **Escola Inteligente** é uma plataforma de apoio à gestão pedagógica e administrativa de escolas públicas brasileiras. Seu objetivo é transformar dados educacionais em ações rápidas e contextualizadas, ajudando equipes escolares a acompanhar a trajetória de cada estudante e a fortalecer a aprendizagem.
+O **Escola Inteligente** é uma iniciativa sem fins lucrativos que usa inteligência artificial e tecnologia para apoiar a gestão pedagógica e administrativa de escolas públicas brasileiras. Seu objetivo é transformar dados educacionais em ações rápidas e contextualizadas, ajudando equipes escolares a acompanhar a trajetória de cada estudante e a fortalecer a aprendizagem.
 
 ## Propósito
 
