@@ -1,0 +1,17 @@
+# Local development state
+backend/.wrangler/
+backend/.vite/
+backend/.next/
+backend/node_modules/
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Logs and operating system files
+*.log
+Thumbs.db
+.DS_Store
