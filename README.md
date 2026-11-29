@@ -45,6 +45,12 @@ npm run dev
 
 O projeto está em fase de testes. Antes de qualquer uso com dados reais, é necessário concluir a integração das telas com a API, revisar permissões por cargo, validar backups e executar a avaliação de privacidade e segurança adequada à LGPD.
 
+Os nomes e registros presentes na demonstração são exemplos fictícios e não devem ser tratados como dados escolares reais.
+
+## Licença
+
+Este projeto é distribuído sob a [licença MIT](LICENSE).
+
 ## Contribuições
 
 Contribuições são bem-vindas. Ao propor melhorias, priorize acessibilidade, privacidade, uso em dispositivos de baixo custo e a realidade das redes públicas brasileiras.
